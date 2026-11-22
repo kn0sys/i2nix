@@ -197,12 +197,12 @@ echo "[+] Firewall configured and enabled."
     ```
 2.  Apply settings: `sudo sysctl --system`.
 
-### Legwork - Default Search Engine
+### Vesica - Default Search Engine
 
 * Go to Firefox(Librewolf) `about:preferences#search` - `search shortcuts` - `Add`
-* Search Engine Name: `Legwork`
-* URL: `http://legwork.i2p/yacysearch.html?query=%s`
+* Search Engine Name: `Vesica`
+* URL: `http://2wnr3gkdaheln5wev5gdfbnjegvy7eezpzcduh5fnwwibav4376q.b32.i2p/?q=%s`
 * Save Engine
-* Set Default to `Legwork`
+* Set Default to `Vesica`
 ---
 *This guide provides the steps to create a functional i2nix system. Further security hardening is always encouraged.*
