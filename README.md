@@ -201,7 +201,7 @@ echo "[+] Firewall configured and enabled."
 
 * Go to Firefox(Librewolf) `about:preferences#search` - `search shortcuts` - `Add`
 * Search Engine Name: `Vesica`
-* URL: `http://2wnr3gkdaheln5wev5gdfbnjegvy7eezpzcduh5fnwwibav4376q.b32.i2p/?q=%s`
+* URL: `http://vesica.i2p/?q=%s`
 * Save Engine
 * Set Default to `Vesica`
 ---
