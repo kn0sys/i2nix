@@ -115,11 +115,11 @@ cat <<POLICIES > /etc/firefox/policies/policies.json
 }
 POLICIES
 
-mkdir -p /usr/local/share/applications
+mkdir -p /usr/share/applications
 cat <<DESKTOP > /usr/local/share/applications/firefox.desktop
 [Desktop Entry]
 Name=Firefox (Sandboxed)
-Exec=firejail firefox %u
+Exec=firejail firefox
 Comment=Sandboxed private web browser
 Icon=firefox
 Type=Application
