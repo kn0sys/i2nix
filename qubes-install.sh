@@ -40,8 +40,8 @@ cat <<TUNNELS >> /etc/i2pd/tunnels.conf
 type = client
 address = 127.0.0.1
 port = 7660
-destination = pop3.postman.i2p
-keys = pop3.dat
+destination = pop.postman.i2p
+keys = pop.dat
 
 [SMTP]
 type = client
