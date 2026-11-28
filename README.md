@@ -197,12 +197,12 @@ echo "[+] Firewall configured and enabled."
     ```
 2.  Apply settings: `sudo sysctl --system`.
 
-### Vesica - Default Search Engine
+### Nyxis - Default Search Engine
 
 * Go to Firefox(Librewolf) `about:preferences#search` - `search shortcuts` - `Add`
-* Search Engine Name: `Vesica`
-* URL: `http://vesica.i2p/?q=%s`
+* Search Engine Name: `Nyxis`
+* URL: `http://nyxis.i2p/search?q=%s`
 * Save Engine
-* Set Default to `Vesica`
+* Set Default to `Nyxis`
 ---
 *This guide provides the steps to create a functional i2nix system. Further security hardening is always encouraged.*
