@@ -111,6 +111,16 @@ cat <<POLICIES > /etc/firefox/policies/policies.json
         "media.peerconnection.enabled": { "Value": false, "Status": "locked" },
         "privacy.firstparty.isolate": { "Value": true, "Status": "locked" }
     }
+    "DisableFormHistory": true,
+    "SanitizeOnShutdown": {
+      "Cache": true,
+      "Cookies": true,
+      "FormData": true,
+      "History": true,
+      "Sessions": true,
+      "SiteSettings": true,
+      "Locked": true
+    }
   }
 }
 POLICIES
