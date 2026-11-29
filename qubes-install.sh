@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Automates the creation of i2nix-gateway and i2nix-workstation in Qubes OS dom0
-
+# Usage './qubes-install.sh {TEMPLATE-VERSION}'
 set -e
 
 # Define Fedora template version
-FEDORA_VER="43"
+FEDORA_VER="$1"
 BASE_TEMPLATE="fedora-${FEDORA_VER}-xfce"
 GW_TEMPLATE="i2nix-gateway-f${FEDORA_VER}"
 WS_TEMPLATE="i2nix-workstation-f${FEDORA_VER}"
